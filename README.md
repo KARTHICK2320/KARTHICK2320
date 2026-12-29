@@ -1,187 +1,149 @@
 <div align="center">
 
-<!-- 1. HERO BANNER -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Karthickraja%20K&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=Web%20Developer%20%7C%20React.js%20%7C%20JavaScript%20(ES6%2B)&descAlignY=62&descSize=16" alt="header banner"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Karthickraja%20K&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=Full%20Stack%20Developer%20%7C%20React.js%20%7C%20Flask%20%7C%20MySQL&descAlignY=62&descSize=16" alt="Karthickraja K - Full Stack Developer"/>
 
-<!-- 2. TYPING HEADER -->
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=1000&color=70A5FD&center=true&vCenter=true&width=750&lines=Web+Developer+%7C+React.js+%2B+JavaScript+(ES6%2B);Building+real-time%2C+component-based+UIs;Currently+building+a+Node.js+%2B+Express+backend;Open+to+Frontend+%2F+Junior+Web+Developer+roles" alt="typing svg"/>
-
-<a href="https://www.linkedin.com/in/karthickraja-k23/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white" /></a>
-<a href="mailto:karthickr2304@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" /></a>
-<img src="https://img.shields.io/badge/Theni,_Tamil_Nadu-India-success?style=flat-square&logo=googlemaps&logoColor=white" />
-<img src="https://komarev.com/ghpvc/?username=KARTHICK2320&style=flat-square&color=70A5FD" alt="profile views"/>
+<p>
+<a href="https://karthickraja-dev-portfolio.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-00C7B7?style=flat-square&logo=netlify&logoColor=white" alt="Portfolio"/></a>
+<a href="https://www.linkedin.com/in/karthickraja-k23/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:karthickr2304@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
+<img src="https://img.shields.io/badge/Tamil_Nadu-India-success?style=flat-square&logo=googlemaps&logoColor=white" alt="Location"/>
+<img src="https://komarev.com/ghpvc/?username=KARTHICK2320&style=flat-square&color=70A5FD" alt="Profile views"/>
+</p>
 
 </div>
 
-<br/>
+<h2>Professional Summary</h2>
 
-<!-- 3. CODE-BLOCK ABOUT ME -->
-<img align="right" width="380" src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif"/>
+<p>
+Full Stack Developer with hands-on experience across the web application lifecycle: REST API design, relational database integration, and React.js frontends. Independently built a full inventory management system (React.js, Flask, MySQL) with JWT authentication and tested API endpoints. Experienced in Python, JavaScript, and SQL. B.E. Computer Science and Engineering graduate (2026), open to Junior Web Developer and Full Stack roles.
+</p>
 
-```javascript
-const karthickraja = {
-    role: "Web Developer",
-    location: "Theni, Tamil Nadu, India",
-    degree: "B.E. Computer Science & Engineering",
-    college: "RVS College of Engineering and Technology, Coimbatore",
-    graduating: 2026,
+<h2>Core Skills</h2>
 
-    coreStack: ["React.js", "JavaScript (ES6+)", "HTML5", "CSS3"],
-    alsoKnow: ["Java", "Python", "MySQL"],
-
-    currentlyBuilding: [
-        "Node.js + Express REST API",
-        "JWT Authentication",
-        "MVC Architecture (for GIMS backend)"
-    ],
-
-    interests: [
-        "Component-based architecture",
-        "Rendering performance optimization",
-        "Web security fundamentals (XSS prevention, input sanitization)"
-    ],
-
-    funFact: "Built an IoT seizure-detection alert system before finishing his first production backend.",
-
-    motto: () => "Ship clean components. Sanitize every input. Never trust the client."
-};
-```
-
-<br/>
-
-<!-- 4. TECH BADGES -->
 <div align="center">
 
-**Languages**
+<p><b>Languages</b><br/>
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript"/>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
+<img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="SQL"/>
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5"/>
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3"/>
+</p>
 
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
-<img src="https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white" />
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" />
+<p><b>Frameworks &amp; Libraries</b><br/>
+<img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React"/>
+<img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" alt="Flask"/>
+<img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS"/>
+<img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite"/>
+</p>
 
-**Frameworks & Libraries**
+<p><b>Databases</b><br/>
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL"/>
+<img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB"/>
+</p>
 
-<img src="https://img.shields.io/badge/React.js-61DAFB?style=flat-square&logo=react&logoColor=black" />
-
-**Database**
-
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
-
-**Tools**
-
-<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
-<img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" />
-<img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" />
-
-</div>
-
-<br/>
-
-<!-- 5. GITHUB STATS + 6. TOP LANGUAGES -->
-<div align="center">
-
-<a href="https://github.com/KARTHICK2320">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=KARTHICK2320&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&bg_color=0d1117&title_color=70a5fd&icon_color=bf91f3&text_color=c9d1d9&border_radius=10" />
-</a>
-<a href="https://github.com/KARTHICK2320">
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KARTHICK2320&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=70a5fd&text_color=c9d1d9&langs_count=8&border_radius=10" />
-</a>
-
-<!-- 7. STREAK STATS -->
-<img src="https://streak-stats.demolab.com?user=KARTHICK2320&theme=tokyonight-duo&hide_border=true&background=0D1117&ring=70A5FD&fire=BF91F3&currStreakLabel=70A5FD&sideLabels=38BDAE&dates=8B949E&currStreakNum=C9D1D9&sideNums=C9D1D9&stroke=0D1117&border_radius=10" />
-
-<!-- 8. ACTIVITY GRAPH -->
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=KARTHICK2320&theme=tokyo-night&bg_color=0d1117&color=70a5fd&line=bf91f3&point=38bdae&area=true&hide_border=true" />
-
-<!-- 9. TROPHY WALL -->
-<img src="https://github-profile-trophy.vercel.app/?username=KARTHICK2320&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7&margin-w=4" />
+<p><b>Deployment &amp; Tools</b><br/>
+<img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel"/>
+<img src="https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=black" alt="Render"/>
+<img src="https://img.shields.io/badge/Netlify-00C7B7?style=flat-square&logo=netlify&logoColor=white" alt="Netlify"/>
+<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"/>
+<img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" alt="VS Code"/>
+</p>
 
 </div>
 
+<p><b>Also working with:</b> REST API integration, JWT authentication, input validation, React Hooks and Context API, component-based architecture. <b>Strengthening:</b> Flask, Context API, MongoDB.</p>
+
+<h2>Professional Experience</h2>
+
+<details open>
+<summary><b>Full Stack Web Developer Intern</b> · Pargavan Cyber Solutions, Coimbatore · 2025 – 2026</summary>
 <br/>
 
-<!-- 10. WORK EXPERIENCE -->
-## 💼 Work Experience
+<blockquote>
+<code>React.js</code> <code>JavaScript (ES6+)</code> <code>Hooks</code> <code>Context API</code> <code>REST APIs</code> <code>JWT</code> <code>Flask</code>
+</blockquote>
 
-<details>
-<summary><b>Frontend Developer Intern @ Pargavan Cyber Solutions, Coimbatore</b> (2025 – 2026)</summary>
-<br/>
-
-> `React.js` `JavaScript (ES6+)` `React Hooks` `Context API` `REST APIs` `XSS Prevention`
-
-- Architected the **GIMS** frontend using React.js and JavaScript (ES6+) with a component-based architecture spanning Dashboard, Inventory, Alerts, and Reports modules, enabling real-time inventory auditing and role-based data management.
-- Built reusable React components with state management via React Hooks and Context API, improving rendering efficiency and reducing code duplication across the application.
-- Integrated REST APIs for live stock data flow; implemented XSS-safe form validation and input sanitization to protect sensitive operational data from injection vulnerabilities.
-- Developed the **Track My Customer (CRM)** module with add/edit workflows, status tracking, and automated low-stock alert triggers; collaborated with backend engineers to define API contracts and data flows.
+<ul>
+<li>Built the React.js frontend for <b>GIMS</b>, an inventory management system, across Dashboard, Inventory, Alerts, and Reports modules.</li>
+<li>Developed reusable React components with state managed via Hooks and Context API, reducing duplicated UI code by consolidating repeated patterns into shared components.</li>
+<li>Integrated REST APIs for live stock data between frontend and backend; implemented input sanitisation and XSS-safe form validation.</li>
+<li>Built the React frontend for the <b>Track My Customer (CRM)</b> module with JWT-authenticated flows; worked with backend engineers on Flask API integration for add/edit workflows and automated low-stock alert triggers.</li>
+</ul>
 
 </details>
 
-<details>
-<summary><b>Automation Intern @ IPCS Automation, Coimbatore</b> (2024)</summary>
-<br/>
+<h2>Featured Projects</h2>
 
-> `Python` `PLC Integration` `Workflow Automation`
+<table align="center">
+<tr>
+<th align="left">Project</th>
+<th align="left">Stack</th>
+<th align="left">Highlights</th>
+</tr>
+<tr>
+<td valign="top"><a href="https://github.com/KARTHICK2320/GIMS"><b>GIMS</b></a><br/>Generic Inventory Management System · 2026</td>
+<td valign="top">React.js, Vite, Flask (Python), MySQL, JWT, REST APIs</td>
+<td valign="top">Independently built full-stack application: Flask REST API with JWT authentication, custom middleware, and centralised error handling. Tested endpoints covering CRUD, search, and department filtering; role-based access flows and automated low-stock threshold alerts.</td>
+</tr>
+<tr>
+<td valign="top"><b>EatAndMeat</b><br/>Food Ordering Platform · 2026</td>
+<td valign="top">React.js, Vite, Node.js, Express.js, MongoDB, Axios</td>
+<td valign="top">Responsive ordering frontend with product browsing, search, category filtering, and cart. REST API integration for authentication and order management. AI-assisted backend development; deployed on Vercel (frontend) and Render (backend) with MongoDB Atlas.</td>
+</tr>
+<tr>
+<td valign="top"><b>Track My Customer</b><br/>CRM Module · 2025 – 2026</td>
+<td valign="top">HTML, CSS, JavaScript, Tailwind CSS, Flask API</td>
+<td valign="top">Tailwind-styled responsive customer management UI with status tracking and automated alert triggers; contributed Flask endpoint logic for status tracking and alerts alongside frontend integration.</td>
+</tr>
+</table>
 
-- Built Python scripts for data processing and workflow automation.
-- Gained hands-on exposure to PLC integration and real-time industrial data monitoring.
+<h2>Education &amp; Certifications</h2>
 
-</details>
+<table align="center">
+<tr>
+<th align="left">Credential</th>
+<th align="left">Institution</th>
+<th align="left">Year</th>
+</tr>
+<tr>
+<td>B.E. Computer Science and Engineering (CGPA 7.6 / 10)</td>
+<td>RVS College of Engineering and Technology, Coimbatore</td>
+<td>2021 – 2026</td>
+</tr>
+<tr>
+<td>UI Developer Certification</td>
+<td>Infosys Springboard</td>
+<td></td>
+</tr>
+<tr>
+<td>Programming in Java</td>
+<td>NPTEL</td>
+<td></td>
+</tr>
+<tr>
+<td>Python Programming</td>
+<td>IPCS Automation</td>
+<td></td>
+</tr>
+</table>
 
-<br/>
-
-<!-- 11. FEATURED PROJECTS -->
-## 🚀 Featured Projects
+<h2>GitHub Snapshot</h2>
 
 <div align="center">
-
-| Project | Stack | Highlights |
-|---|---|---|
-| **GIMS – Generic Inventory Management System** | React.js, JavaScript (ES6+), HTML5, CSS3, REST APIs, MySQL | Full-stack responsive web app with real-time stock lifecycle management, automated threshold alerts, and secure role-based access control. |
-| **Automatic Epileptic Seizure Detection & Mobile Alert System** | ESP32, IoT, Fuzzy Logic, ThingSpeak, GSM | EMG, pulse, temperature & accelerometer sensor fusion via fuzzy logic; GSM mobile alerts + ThingSpeak cloud monitoring for real-time emergency response. |
-| **Android Text Validation** | Jetpack Compose | Led a 3-member team building a modular UI validation system with reusable component design. |
-
+<a href="https://github.com/KARTHICK2320"><img height="170" src="https://github-readme-stats.vercel.app/api?username=KARTHICK2320&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&hide_rank=true&bg_color=0d1117&title_color=70a5fd&icon_color=bf91f3&text_color=c9d1d9&border_radius=10" alt="GitHub stats"/></a>
+<a href="https://github.com/KARTHICK2320"><img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KARTHICK2320&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=70a5fd&text_color=c9d1d9&langs_count=8&border_radius=10" alt="Top languages"/></a>
 </div>
 
-<br/>
+<h2>Contact</h2>
 
-<!-- 12. CERTIFICATIONS (in place of Achievements — none claimed that aren't backed by the resume) -->
-## 📜 Certifications
-
-<div align="center">
-
-| 🏅 | Certification | Issuer | Year |
-|---|---|---|---|
-| 🎨 | UI Developer Certification | Infosys Springboard | 2025 |
-| ☕ | Programming in Java | NPTEL | 2024 |
-| ☁️ | Cloud Infrastructure | Oracle University | 2024 |
-| 🐍 | Python Programming | IPCS Automation | 2024 |
-
-</div>
-
-<br/>
-
-<!-- 13. EDUCATION + CURRENTLY LEARNING + FOOTER -->
-## 🎓 Education
+<p>
+<a href="https://karthickraja-dev-portfolio.netlify.app/">Portfolio</a> ·
+<a href="https://www.linkedin.com/in/karthickraja-k23/">LinkedIn</a> ·
+<a href="mailto:karthickr2304@gmail.com">karthickr2304@gmail.com</a>
+</p>
 
 <div align="center">
-
-| Degree | Institution | Year | Score |
-|---|---|---|---|
-| B.E. Computer Science & Engineering | RVS College of Engineering and Technology, Coimbatore | 2022 – 2026 | CGPA: 7.64 / 10 |
-
-</div>
-
-## 🔭 Currently Learning
-
-```text
-🧱 Backend Development  → Node.js, Express.js, MVC Architecture
-🔐 Authentication        → JWT (JSON Web Tokens)
-🗄️ Database              → MySQL schema design for production APIs
-```
-
-<br/>
-
-<div align="center">
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer&animation=twinkling" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer&animation=twinkling" alt="footer"/>
 </div>
