@@ -76,26 +76,110 @@ Full Stack Developer with hands-on experience across the web application lifecyc
 
 <h2>Featured Projects</h2>
 
-<table align="center">
+<h3>1. GIMS: Generic Inventory Management System <sub>(2026)</sub></h3>
+
+<p>
+A full-stack inventory management system with a React frontend and a Flask REST API backed by MySQL. Covers stock tracking, search and department filtering, role-based access flows, JWT authentication, and automated low-stock alerts.
+<br/><a href="https://github.com/KARTHICK2320/GIMS">View repository</a>
+</p>
+
+<table>
 <tr>
-<th align="left">Project</th>
-<th align="left">Stack</th>
-<th align="left">Highlights</th>
+<td valign="top" width="160"><b>Tech stack</b></td>
+<td valign="top">React.js, Vite, JavaScript (ES6+), Flask (Python), MySQL, JWT, REST APIs</td>
 </tr>
 <tr>
-<td valign="top"><a href="https://github.com/KARTHICK2320/GIMS"><b>GIMS</b></a><br/>Generic Inventory Management System · 2026</td>
-<td valign="top">React.js, Vite, Flask (Python), MySQL, JWT, REST APIs</td>
-<td valign="top">Independently built full-stack application: Flask REST API with JWT authentication, custom middleware, and centralised error handling. Tested endpoints covering CRUD, search, and department filtering; role-based access flows and automated low-stock threshold alerts.</td>
+<td valign="top"><b>Frontend</b></td>
+<td valign="top">
+<ul>
+<li>Dashboard, Inventory, Alerts, and Reports modules built with a component-based architecture</li>
+<li>Reusable React components with state managed via Hooks and Context API</li>
+<li>Input sanitisation and XSS-safe form validation</li>
+</ul>
+</td>
 </tr>
 <tr>
-<td valign="top"><b>EatAndMeat</b><br/>Food Ordering Platform · 2026</td>
-<td valign="top">React.js, Vite, Node.js, Express.js, MongoDB, Axios</td>
-<td valign="top">Responsive ordering frontend with product browsing, search, category filtering, and cart. REST API integration for authentication and order management. AI-assisted backend development; deployed on Vercel (frontend) and Render (backend) with MongoDB Atlas.</td>
+<td valign="top"><b>Backend and API</b></td>
+<td valign="top">
+<ul>
+<li>Flask REST API with JWT authentication</li>
+<li>Custom middleware for request handling and centralised error handling</li>
+<li>Endpoints designed and tested against MySQL, covering CRUD, search, and department-filtering workflows</li>
+<li>Backend structured into modular components</li>
+</ul>
+</td>
 </tr>
 <tr>
-<td valign="top"><b>Track My Customer</b><br/>CRM Module · 2025 – 2026</td>
-<td valign="top">HTML, CSS, JavaScript, Tailwind CSS, Flask API</td>
-<td valign="top">Tailwind-styled responsive customer management UI with status tracking and automated alert triggers; contributed Flask endpoint logic for status tracking and alerts alongside frontend integration.</td>
+<td valign="top"><b>Key features</b></td>
+<td valign="top">
+<ul>
+<li>Live stock data flow between frontend and backend</li>
+<li>Role-based access flows</li>
+<li>Automated low-stock threshold alerts</li>
+<li>Search and department filtering</li>
+</ul>
+</td>
+</tr>
+<tr>
+<td valign="top"><b>Planned expansion</b></td>
+<td valign="top">Reporting, analytics, and multi-user permissions</td>
+</tr>
+</table>
+
+<h3>2. EatAndMeat: Food Ordering Platform <sub>(2026)</sub></h3>
+
+<p>
+A responsive food ordering web application where users browse products, search, filter by category, and manage a cart. The React frontend connects to a Node.js and Express backend over REST APIs.
+</p>
+
+<table>
+<tr>
+<td valign="top" width="160"><b>Tech stack</b></td>
+<td valign="top">React.js, JavaScript, Vite, Axios, Node.js, Express.js, MongoDB (Atlas), REST APIs</td>
+</tr>
+<tr>
+<td valign="top"><b>Frontend</b></td>
+<td valign="top">
+<ul>
+<li>Responsive UI built with React.js and Vite</li>
+<li>Product browsing, search, and category-based filtering</li>
+<li>Cart functionality</li>
+</ul>
+</td>
+</tr>
+<tr>
+<td valign="top"><b>Integration</b></td>
+<td valign="top">
+<ul>
+<li>REST APIs consumed with Axios to retrieve product data</li>
+<li>Frontend workflows connected to backend services for authentication and order management</li>
+</ul>
+</td>
+</tr>
+<tr>
+<td valign="top"><b>Backend and data</b></td>
+<td valign="top">Node.js and Express.js backend with MongoDB Atlas for data management. Backend implementation and debugging were done with AI-assisted development.</td>
+</tr>
+<tr>
+<td valign="top"><b>Deployment</b></td>
+<td valign="top">Frontend on Vercel, backend on Render</td>
+</tr>
+</table>
+
+<h3>3. Track My Customer: CRM Module <sub>(2025 – 2026)</sub></h3>
+
+<p>
+A customer management module built during the Pargavan Cyber Solutions internship, with a Tailwind-styled responsive UI, status tracking, and automated alert triggers integrated with backend APIs.
+</p>
+
+<table>
+<tr>
+<td valign="top" width="160"><b>Tech stack</b></td>
+<td valign="top">HTML, CSS, JavaScript, Tailwind CSS, Python Flask API</td>
+</tr>
+<tr>
+<td valign="top"><b>Contribution</b></td>
+<td valign="top">Frontend integration, plus endpoint logic for status tracking and automated alert triggers in the module's Flask API, in collaboration with the backend team</td>
 </tr>
 </table>
 
@@ -128,13 +212,6 @@ Full Stack Developer with hands-on experience across the web application lifecyc
 <td></td>
 </tr>
 </table>
-
-<h2>GitHub Snapshot</h2>
-
-<div align="center">
-<a href="https://github.com/KARTHICK2320"><img height="170" src="https://github-readme-stats.vercel.app/api?username=KARTHICK2320&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&hide_rank=true&bg_color=0d1117&title_color=70a5fd&icon_color=bf91f3&text_color=c9d1d9&border_radius=10" alt="GitHub stats"/></a>
-<a href="https://github.com/KARTHICK2320"><img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KARTHICK2320&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=70a5fd&text_color=c9d1d9&langs_count=8&border_radius=10" alt="Top languages"/></a>
-</div>
 
 <h2>Contact</h2>
 
